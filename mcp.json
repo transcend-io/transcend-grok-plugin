@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "transcend": {
+      "type": "streamable-http",
+      "url": "https://mcp.us.transcend.io/mcp",
+      "auth": {
+        "CLIENT_ID": "transcend_mcp_cursor"
+      }
+    }
+  }
+}

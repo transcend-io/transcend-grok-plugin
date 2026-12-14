@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "transcend",
+  "version": "1.0.0",
+  "description": "Manage privacy operations in Transcend from Grok Build — preference management, DSRs, consent, assessments, and more.",
+  "author": {
+    "name": "Transcend",
+    "email": "safaa@transcend.io",
+    "url": "https://transcend.io"
+  },
+  "repository": "https://github.com/transcend-io/transcend-grok-plugin",
+  "homepage": "https://docs.transcend.io/docs/artificial-intelligence/mcp/mcp-hosted-server-setup",
+  "license": "MIT",
+  "keywords": [
+    "transcend",
+    "transcend mcp",
+    "privacy",
+    "dsr",
+    "consent",
+    "preference management",
+    "assessments"
+  ],
+  "logo": "assets/logo.png"
+}
